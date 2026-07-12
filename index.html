@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Hub</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #0f0c20;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-container {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px 30px;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00f2fe;
+            box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            background: linear-gradient(45deg, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: #a0aec0;
+            margin-bottom: 30px;
+        }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .social-link i {
+            font-size: 20px;
+        }
+
+        /* Hover Effects with Custom Colors for Each Platform */
+        .social-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .facebook:hover {
+            background: #1877f2;
+            border-color: #1877f2;
+        }
+
+        .instagram:hover {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            border-color: #dc2743;
+        }
+
+        .tiktok:hover {
+            background: #000000;
+            border-color: #ee1d52;
+            box-shadow: 2px 2px 0 #ee1d52, -2px -2px 0 #69c9d0;
+        }
+
+        .youtube:hover {
+            background: #ff0000;
+            border-color: #ff0000;
+        }
+
+        .github:hover {
+            background: #24292e;
+            border-color: #24292e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <!-- Profile Image -->
+        <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
+        
+        <!-- Name & Bio -->
+        <h2>Sabbir Sadaf </h2>
+        <p class="bio"></p>
+        
+        <!-- Social Links Buttons -->
+        <div class="links-wrapper">
+            
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/Avro.voiraa.dee.oidaree" target="_blank" class="social-link facebook">
+                <span><i class="fab fa-facebook-f"></i> &nbsp;&nbsp;Facebook</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/sabbir.sadaaf?igsh=MTlzcm9pbmVkajJyZA==" target="_blank" class="social-link instagram">
+                <span><i class="fab fa-instagram"></i> &nbsp;&nbsp;Instagram</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+
+            <!-- TikTok -->
+            <a href="tiktok.com/@avroo.hasan.pritom" target="_blank" class="social-link tiktok">
+                <span><i class="fab fa-tiktok"></i> &nbsp;&nbsp;TikTok</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+
+        
+
+        </div>
+    </div>
+
+</body>
+</html>
